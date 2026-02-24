@@ -1,25 +1,20 @@
 import logo from './logo.svg';
 import './App.css';
+var Voiture = /** @class */ (function () {
+    function Voiture(make, model, year) {
+        this.make = make;
+        this.model = model;
+        this.year = year;
+    }
+    Voiture.prototype.start = function () {
+        console.log("Car engine started");
+    };
+    return Voiture;
+}());
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
-}
+var maVoiture = new Voiture("Toyota", "Corolla", 2022);
+maVoiture.start();
+console.log(object)
+
 
 export default App;
